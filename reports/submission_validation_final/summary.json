@@ -1,0 +1,18 @@
+{
+  "data_rows": 10495,
+  "model": "catboost",
+  "feature_set": "pruned",
+  "text_profile": "simple",
+  "cv_folds": 3,
+  "high_acuity_threshold": 0.56,
+  "pediatric_high_acuity_threshold": 0.41,
+  "accuracy": 0.444402096236303,
+  "macro_f1": 0.3510594858139203,
+  "weighted_f1": 0.46285917951913885,
+  "quadratic_weighted_kappa": 0.3631138170562863,
+  "high_acuity_recall": 0.7345744680851064,
+  "undertriage_rate": 0.2654255319148936,
+  "undertriage_safe_score": 0.6386957225173099,
+  "hybrid_high_acuity_recall": 0.7797872340425532,
+  "hybrid_undertriage_rate": 0.22021276595744682
+}
